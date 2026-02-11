@@ -61,6 +61,6 @@ set hlsearch
 " ESC2回でハイライト解除
 nmap <Esc><Esc> :nohlsearch<CR><Esc>
 
-"左右のカーソル移動で行間移動可能にする設定
+" 左右のカーソル移動で行間移動可能にする設定
 set whichwrap=b,s,<,>,[,]
 
